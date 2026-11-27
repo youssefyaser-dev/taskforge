@@ -1,0 +1,1 @@
+{ "name": "taskforge", "version": "1.0.0", "description": "Job queue library with priorities, delayed jobs, retries with backoff, a concurrency limit and a dead-letter list, plus a dashboard page.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8760" }, "license": "MIT" }
